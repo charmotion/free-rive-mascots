@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kiko | Charmotion</title>
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #F4F4F2; font-family: system-ui, sans-serif; }
+  canvas { width: min(80vw, 520px); height: min(80vw, 520px); }
+  .moods { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-top: 12px; }
+  button { border: 0; border-radius: 999px; padding: 10px 16px; font-size: 15px; cursor: pointer; }
+</style>
+</head>
+<body>
+<div>
+  <canvas id="char" width="1040" height="1040"></canvas>
+  <div class="moods"><button onclick="setMood(0)">idle</button><button onclick="setMood(1)">happy</button><button onclick="setMood(2)">wave</button><button onclick="setMood(3)">thinking</button><button onclick="setMood(4)">sad</button><button onclick="setMood(5)">loading</button><button onclick="setMood(6)">listening</button><button onclick="setMood(7)">talking</button><button onclick="setMood(8)">sleeping</button><button onclick="setMood(9)">attention</button></div>
+  <div class="moods"></div>
+</div>
+<script src="https://unpkg.com/@rive-app/canvas@2"></script>
+<script>
+  // Serve this file over http (e.g. `npx serve .`) from the repo root
+  // Data Binding (Rive's recommended API): the `Character` view model drives
+  // CharacterViewModelMachine. Loops: set `mood`. One-shots: fire a trigger;
+  // it plays once, then returns to the mood (`exit` stays hidden until `enter`).
+  const r = new rive.Rive({
+    src: "../../kiko.riv",
+    canvas: document.getElementById("char"),
+    stateMachine: "CharacterViewModelMachine",
+    autoBind: true,
+    autoplay: true,
+    onLoad: () => r.resizeDrawingSurfaceToCanvas(),
+  });
+  function setMood(v) { r.viewModelInstance.number("mood").value = v; }
+  function play(name) { r.viewModelInstance.trigger(name).trigger(); }
+</script>
+</body>
+</html>

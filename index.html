@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Rive mascots: Owly, Gummo and Kiko with 10 moods | Charmotion</title>
+<meta name="description" content="Three free Rive character animations with a ready state machine: idle, happy, wave, thinking, sad, loading, listening, talking, sleeping and attention. CC BY 4.0.">
+<link rel="canonical" href="https://charmotion.github.io/free-rive-mascots/">
+<style>
+  :root { --ink: #1d1d22; --muted: #6b6b73; --paper: #f4f1ea; --card: #fffdf8; --line: #e4dfd4; --accent: #ff5a36; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 1080px; margin: 0 auto; padding: 48px 20px 64px; }
+  h1 { font-size: clamp(28px, 4vw, 44px); line-height: 1.1; margin: 0 0 12px; letter-spacing: -0.02em; }
+  p.lede { color: var(--muted); max-width: 680px; margin: 0 0 28px; }
+  .moods { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 24px; }
+  .moods button { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 8px 14px; font: inherit; font-size: 14px; cursor: pointer; }
+  .moods button[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 16px; }
+  .card canvas { width: 100%; aspect-ratio: 1; display: block; }
+  .card h2 { font-size: 18px; margin: 8px 0 2px; }
+  .card p { margin: 0 0 10px; color: var(--muted); font-size: 14px; }
+  .card a { color: var(--ink); font-size: 14px; margin-right: 12px; }
+  footer { margin-top: 40px; color: var(--muted); font-size: 14px; }
+  footer a { color: var(--ink); }
+  @media (prefers-reduced-motion: reduce) { .card canvas { display: none; } .card img { display: block !important; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Free Rive mascots with 10 moods</h1>
+  <p class="lede">Owly, Gummo and Kiko are free Rive characters with one state machine each. Set a single number, <code>mood</code>, and the character blends into idle, happy, wave, thinking, sad, loading, listening, talking, sleeping or attention. Tap a mood to drive all three.</p>
+
+  <div class="moods" role="group" aria-label="Mood">
+    <button data-mood="0" aria-pressed="true">idle</button>
+    <button data-mood="1" aria-pressed="false">happy</button>
+    <button data-mood="2" aria-pressed="false">wave</button>
+    <button data-mood="3" aria-pressed="false">thinking</button>
+    <button data-mood="4" aria-pressed="false">sad</button>
+    <button data-mood="5" aria-pressed="false">loading</button>
+    <button data-mood="6" aria-pressed="false">listening</button>
+    <button data-mood="7" aria-pressed="false">talking</button>
+    <button data-mood="8" aria-pressed="false">sleeping</button>
+    <button data-mood="9" aria-pressed="false">attention</button>
+  </div>
+
+  <div class="grid">
+    <div class="card" data-char="owly">
+      <canvas width="720" height="720" aria-hidden="true"></canvas>
+      <img src="characters/owly/posters/owly_idle.webp" alt="Owly the owl mascot" style="display:none;width:100%">
+      <h2>Owly</h2>
+      <p>A soft owl for apps and onboarding.</p>
+      <a href="characters/owly/owly.riv" download>owly.riv</a><a href="https://rive.app/marketplace/29300-55492-owly-interactive-owl-mascot-with-10-moods/">Remix in Rive</a>
+    </div>
+    <div class="card" data-char="gummo">
+      <canvas width="720" height="720" aria-hidden="true"></canvas>
+      <img src="characters/gummo/posters/gummo_idle.webp" alt="Gummo the green blob mascot" style="display:none;width:100%">
+      <h2>Gummo</h2>
+      <p>A squishy blob for games and playful products.</p>
+      <a href="characters/gummo/gummo.riv" download>gummo.riv</a><a href="https://rive.app/marketplace/29301-55491-gummo-interactive-blob-mascot-with-10-moods/">Remix in Rive</a>
+    </div>
+    <div class="card" data-char="kiko">
+      <canvas width="720" height="720" aria-hidden="true"></canvas>
+      <img src="characters/kiko/posters/kiko_idle.webp" alt="Kiko the blue fox mascot" style="display:none;width:100%">
+      <h2>Kiko</h2>
+      <p>A friendly fox for assistants and chat.</p>
+      <a href="characters/kiko/kiko.riv" download>kiko.riv</a><a href="https://rive.app/marketplace/29302-55490-kiko-interactive-fox-mascot-with-10-moods/">Remix in Rive</a>
+    </div>
+  </div>
+
+  <footer>
+    Characters by <a href="https://charmotion.app">Charmotion</a>, CC BY 4.0: credit "Charmotion (charmotion.app)" when you use them.
+    Want your own character or logo animated like this? <a href="https://charmotion.app">charmotion.app</a>.
+    Source on <a href="https://github.com/charmotion/free-rive-mascots">GitHub</a>.
+  </footer>
+</main>
+
+<script src="https://unpkg.com/@rive-app/canvas@2"></script>
+<script>
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const chars = reduce ? [] : [...document.querySelectorAll(".card")].map((card) => {
+    const name = card.dataset.char;
+    const r = new rive.Rive({
+      src: `characters/${name}/${name}.riv`,
+      canvas: card.querySelector("canvas"),
+      stateMachine: "CharacterViewModelMachine",
+      autoBind: true,
+      autoplay: true,
+      onLoad: () => r.resizeDrawingSurfaceToCanvas(),
+    });
+    return r;
+  });
+  document.querySelectorAll(".moods button").forEach((b) => b.addEventListener("click", () => {
+    document.querySelectorAll(".moods button").forEach((x) => x.setAttribute("aria-pressed", x === b ? "true" : "false"));
+    for (const r of chars) r.viewModelInstance?.number("mood") && (r.viewModelInstance.number("mood").value = Number(b.dataset.mood));
+  }));
+</script>
+</body>
+</html>
