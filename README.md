@@ -89,6 +89,17 @@ Add the `rive` package, load the file with `CharacterStateMachine` and set the n
 
 Each character folder also has a plain HTML page with mood buttons in `code/web/`.
 
+## Full examples
+
+Working projects that use these characters, each with a live demo:
+
+| Repo | What it shows |
+|---|---|
+| [rive-data-binding-example](https://github.com/charmotion/rive-data-binding-example) | Rive Data Binding in plain JavaScript: view model properties, `on()` listeners, manual binding |
+| [react-rive-state-machine-example](https://github.com/charmotion/react-rive-state-machine-example) | React state drives the character, with Data Binding hooks and `useStateMachineInput` |
+| [animated-ai-chatbot-avatar](https://github.com/charmotion/animated-ai-chatbot-avatar) | A chat avatar that listens, thinks, talks while the reply streams and sleeps when idle |
+| [swiftui-mascot-example](https://github.com/charmotion/swiftui-mascot-example) | SwiftUI and Xcode |
+
 ## License
 
 The characters (`.riv` files, posters and preview GIFs) are licensed under [CC BY 4.0](LICENSE): use them in personal and commercial projects, change them, remix them. Give credit, for example "Mascot by Charmotion (charmotion.app)". The code samples are MIT, see [LICENSE-CODE](LICENSE-CODE).
