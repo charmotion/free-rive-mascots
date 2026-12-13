@@ -99,6 +99,7 @@ Working projects that use these characters, each with a live demo:
 | [react-rive-state-machine-example](https://github.com/charmotion/react-rive-state-machine-example) | React state drives the character, with Data Binding hooks and `useStateMachineInput` |
 | [animated-ai-chatbot-avatar](https://github.com/charmotion/animated-ai-chatbot-avatar) | A chat avatar that listens, thinks, talks while the reply streams and sleeps when idle |
 | [swiftui-mascot-example](https://github.com/charmotion/swiftui-mascot-example) | SwiftUI and Xcode |
+| [jetpack-compose-rive-example](https://github.com/charmotion/jetpack-compose-rive-example) | Android and Jetpack Compose: the Rive Compose API with Data Binding, and `setNumberState` on `RiveAnimationView` |
 
 ## License
 
