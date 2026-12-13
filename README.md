@@ -15,8 +15,8 @@ Every character has the same contract, so you can swap one for another without c
 
 | Name | Type | What it does |
 |---|---|---|
-| `CharacterStateMachine` | state machine | Number input `mood` (0 to 9) and bool input `accents`. Use it on Android, Flutter and the classic iOS runtime. |
-| `CharacterViewModelMachine` | state machine | The same moods through data binding: view model `Character`, number property `mood`, bool property `accents`. Use it on the web, in React and in the new iOS runtime. |
+| `CharacterStateMachine` | state machine | Number input `mood` (0 to 9) and bool input `accents`. Use it on Flutter, the classic iOS runtime and Android's `RiveAnimationView`. |
+| `CharacterViewModelMachine` | state machine | The same moods through data binding: view model `Character`, number property `mood`, bool property `accents`. Use it on the web, in React, in the new iOS runtime and with the Rive Compose API on Android. |
 | `LaunchStateMachine` | state machine | Plays the `launch` intro once, then idles. For splash screens and hero sections. |
 
 ### Moods
@@ -77,7 +77,7 @@ Add `https://github.com/rive-app/rive-ios` with Swift Package Manager, drag `kik
 
 ### Android
 
-Put `kiko.riv` in `res/raw/` and set the mood on `CharacterStateMachine`:
+Put `kiko.riv` in `res/raw/`. With Jetpack Compose, use the Rive Compose API and set the `mood` property of the `Character` view model (Data Binding); see [jetpack-compose-rive-example](https://github.com/charmotion/jetpack-compose-rive-example). With the older `RiveAnimationView`, state machine inputs still work, though rive-android now marks them deprecated:
 
 ```kotlin
 riveView.setNumberState("CharacterStateMachine", "mood", 3f) // thinking
@@ -91,13 +91,15 @@ Each character folder also has a plain HTML page with mood buttons in `code/web/
 
 ## Full examples
 
-Working projects that use these characters, each with a live demo:
+Working projects that use these characters (the web ones have a live demo):
 
 | Repo | What it shows |
 |---|---|
 | [rive-data-binding-example](https://github.com/charmotion/rive-data-binding-example) | Rive Data Binding in plain JavaScript: view model properties, `on()` listeners, manual binding |
 | [react-rive-state-machine-example](https://github.com/charmotion/react-rive-state-machine-example) | React state drives the character, with Data Binding hooks and `useStateMachineInput` |
 | [animated-ai-chatbot-avatar](https://github.com/charmotion/animated-ai-chatbot-avatar) | A chat avatar that listens, thinks, talks while the reply streams and sleeps when idle |
+| [rive-loading-animation](https://github.com/charmotion/rive-loading-animation) | A character as a loading animation: loading while `fetch()` runs, then happy or sad, a loading button and a page preloader |
+| [nextjs-rive-animation-example](https://github.com/charmotion/nextjs-rive-animation-example) | Next.js App Router: a `"use client"` Rive component rendered from a Server Component, `next/dynamic`, self-hosted WASM |
 | [swiftui-mascot-example](https://github.com/charmotion/swiftui-mascot-example) | SwiftUI and Xcode |
 | [jetpack-compose-rive-example](https://github.com/charmotion/jetpack-compose-rive-example) | Android and Jetpack Compose: the Rive Compose API with Data Binding, and `setNumberState` on `RiveAnimationView` |
 
