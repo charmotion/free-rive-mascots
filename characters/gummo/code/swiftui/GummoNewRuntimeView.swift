@@ -2,7 +2,7 @@ import SwiftUI
 import RiveRuntime   // Swift Package: https://github.com/rive-app/rive-ios
 
 /// New Apple runtime (async, Data Binding). The `Character` view model drives
-/// CharacterViewModelMachine. Uses GummoMood / GummoReaction from GummoView.swift.
+/// CharacterViewModelMachine. Uses GummoMood from GummoView.swift.
 /// Add gummo.riv to the app bundle.
 @MainActor
 final class GummoCharacter: ObservableObject {
@@ -21,11 +21,6 @@ final class GummoCharacter: ObservableObject {
 
     func setMood(_ mood: GummoMood) {
         instance?.setValue(of: NumberProperty(path: "mood"), to: Float(mood.rawValue))
-    }
-
-    /// e.g. `character.play(.success)` after a save.
-    func play(_ reaction: GummoReaction) {
-        instance?.fire(trigger: TriggerProperty(path: reaction.rawValue))
     }
 }
 

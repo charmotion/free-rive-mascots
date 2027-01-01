@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Free Rive mascots: Owly, Gummo and Kiko with 10 moods | Charmotion</title>
-<meta name="description" content="Three free Rive character animations with a ready state machine: idle, happy, wave, thinking, sad, loading, listening, talking, sleeping and attention. CC BY 4.0.">
+<title>23 free Rive mascots with 10 moods | Charmotion</title>
+<meta name="description" content="23 free Rive character animations with a ready state machine: idle, happy, wave, thinking, sad, loading, listening, talking, sleeping and attention. Also as MP4 and WebM. CC BY 4.0.">
 <link rel="canonical" href="https://charmotion.github.io/free-rive-mascots/">
 <style>
   :root { --ink: #1d1d22; --muted: #6b6b73; --paper: #f4f1ea; --card: #fffdf8; --line: #e4dfd4; --accent: #ff5a36; }
@@ -16,21 +16,22 @@
   .moods { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 24px; }
   .moods button { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 8px 14px; font: inherit; font-size: 14px; cursor: pointer; }
   .moods button[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; }
   .card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 16px; }
-  .card canvas { width: 100%; aspect-ratio: 1; display: block; }
   .card h2 { font-size: 18px; margin: 8px 0 2px; }
   .card p { margin: 0 0 10px; color: var(--muted); font-size: 14px; }
   .card a { color: var(--ink); font-size: 14px; margin-right: 12px; }
   footer { margin-top: 40px; color: var(--muted); font-size: 14px; }
   footer a { color: var(--ink); }
-  @media (prefers-reduced-motion: reduce) { .card canvas { display: none; } .card img { display: block !important; } }
+  .stage { position: relative; aspect-ratio: 1; }
+  .stage img, .stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  .stage.on img { visibility: hidden; }
 </style>
 </head>
 <body>
 <main>
-  <h1>Free Rive mascots with 10 moods</h1>
-  <p class="lede">Owly, Gummo and Kiko are free Rive characters with one state machine each. Set a single number, <code>mood</code>, and the character blends into idle, happy, wave, thinking, sad, loading, listening, talking, sleeping or attention. Tap a mood to drive all three.</p>
+  <h1>23 free Rive mascots with 10 moods</h1>
+  <p class="lede">Set a single number, <code>mood</code>, and the character blends into idle, happy, wave, thinking, sad, loading, listening, talking, sleeping or attention. Tap a mood to drive them all.</p>
 
   <div class="moods" role="group" aria-label="Mood">
     <button data-mood="0" aria-pressed="true">idle</button>
@@ -47,30 +48,152 @@
 
   <div class="grid">
     <div class="card" data-char="owly">
-      <canvas width="720" height="720" aria-hidden="true"></canvas>
-      <img src="characters/owly/posters/owly_idle.webp" alt="Owly the owl mascot" style="display:none;width:100%">
+      <div class="stage"><img src="characters/owly/posters/owly_idle.webp" width="720" height="720" alt="Owly, owl mascot"><canvas width="560" height="560" aria-hidden="true"></canvas></div>
       <h2>Owly</h2>
-      <p>A soft owl for apps and onboarding.</p>
-      <a href="characters/owly/owly.riv" download>owly.riv</a><a href="https://rive.app/marketplace/29300-55492-owly-interactive-owl-mascot-with-10-moods/">Remix in Rive</a>
+      <p>Owl</p>
+      <a href="characters/owly/owly.riv" download>.riv</a><a href="https://github.com/charmotion/free-rive-mascots/tree/main/characters/owly/videos">MP4</a><a href="https://github.com/charmotion/free-rive-mascots/releases/latest/download/owly.zip">All files</a>
     </div>
     <div class="card" data-char="gummo">
-      <canvas width="720" height="720" aria-hidden="true"></canvas>
-      <img src="characters/gummo/posters/gummo_idle.webp" alt="Gummo the green blob mascot" style="display:none;width:100%">
+      <div class="stage"><img src="characters/gummo/posters/gummo_idle.webp" width="720" height="720" alt="Gummo, blob monster mascot"><canvas width="560" height="560" aria-hidden="true"></canvas></div>
       <h2>Gummo</h2>
-      <p>A squishy blob for games and playful products.</p>
-      <a href="characters/gummo/gummo.riv" download>gummo.riv</a><a href="https://rive.app/marketplace/29301-55491-gummo-interactive-blob-mascot-with-10-moods/">Remix in Rive</a>
+      <p>Blob monster</p>
+      <a href="characters/gummo/gummo.riv" download>.riv</a><a href="https://github.com/charmotion/free-rive-mascots/tree/main/characters/gummo/videos">MP4</a><a href="https://github.com/charmotion/free-rive-mascots/releases/latest/download/gummo.zip">All files</a>
     </div>
     <div class="card" data-char="kiko">
-      <canvas width="720" height="720" aria-hidden="true"></canvas>
-      <img src="characters/kiko/posters/kiko_idle.webp" alt="Kiko the blue fox mascot" style="display:none;width:100%">
+      <div class="stage"><img src="characters/kiko/posters/kiko_idle.webp" width="720" height="720" alt="Kiko, blue fox mascot"><canvas width="560" height="560" aria-hidden="true"></canvas></div>
       <h2>Kiko</h2>
-      <p>A friendly fox for assistants and chat.</p>
-      <a href="characters/kiko/kiko.riv" download>kiko.riv</a><a href="https://rive.app/marketplace/29302-55490-kiko-interactive-fox-mascot-with-10-moods/">Remix in Rive</a>
+      <p>Blue fox</p>
+      <a href="characters/kiko/kiko.riv" download>.riv</a><a href="https://github.com/charmotion/free-rive-mascots/tree/main/characters/kiko/videos">MP4</a><a href="https://github.com/charmotion/free-rive-mascots/releases/latest/download/kiko.zip">All files</a>
+    </div>
+    <div class="card" data-char="blip">
+      <div class="stage"><img src="characters/blip/posters/blip_idle.webp" width="720" height="720" alt="Blip, slime mascot"><canvas width="560" height="560" aria-hidden="true"></canvas></div>
+      <h2>Blip</h2>
+      <p>Slime</p>
+      <a href="characters/blip/blip.riv" download>.riv</a><a href="https://github.com/charmotion/free-rive-mascots/tree/main/characters/blip/videos">MP4</a><a href="https://github.com/charmotion/free-rive-mascots/releases/latest/download/blip.zip">All files</a>
+    </div>
+    <div class="card" data-char="bram">
+      <div class="stage"><img src="characters/bram/posters/bram_idle.webp" width="720" height="720" alt="Bram, knight mascot" loading="lazy"><canvas width="560" height="560" aria-hidden="true"></canvas></div>
+      <h2>Bram</h2>
+      <p>Knight</p>
+      <a href="characters/bram/bram.riv" download>.riv</a><a href="https://github.com/charmotion/free-rive-mascots/tree/main/characters/bram/videos">MP4</a><a href="https://github.com/charmotion/free-rive-mascots/releases/latest/download/bram.zip">All files</a>
+    </div>
+    <div class="card" data-char="juno">
+      <div class="stage"><img src="characters/juno/posters/juno_idle.webp" width="720" height="720" alt="Juno, wizard mascot" loading="lazy"><canvas width="560" height="560" aria-hidden="true"></canvas></div>
+      <h2>Juno</h2>
+      <p>Wizard</p>
+      <a href="characters/juno/juno.riv" download>.riv</a><a href="https://github.com/charmotion/free-rive-mascots/tree/main/characters/juno/videos">MP4</a><a href="https://github.com/charmotion/free-rive-mascots/releases/latest/download/juno.zip">All files</a>
+    </div>
+    <div class="card" data-char="toast">
+      <div class="stage"><img src="characters/toast/posters/toast_idle.webp" width="720" height="720" alt="Toast, dragon mascot" loading="lazy"><canvas width="560" height="560" aria-hidden="true"></canvas></div>
+      <h2>Toast</h2>
+      <p>Dragon</p>
+      <a href="characters/toast/toast.riv" download>.riv</a><a href="https://github.com/charmotion/free-rive-mascots/tree/main/characters/toast/videos">MP4</a><a href="https://github.com/charmotion/free-rive-mascots/releases/latest/download/toast.zip">All files</a>
+    </div>
+    <div class="card" data-char="latch">
+      <div class="stage"><img src="characters/latch/posters/latch_idle.webp" width="720" height="720" alt="Latch, treasure chest mascot" loading="lazy"><canvas width="560" height="560" aria-hidden="true"></canvas></div>
+      <h2>Latch</h2>
+      <p>Treasure chest</p>
+      <a href="characters/latch/latch.riv" download>.riv</a><a href="https://github.com/charmotion/free-rive-mascots/tree/main/characters/latch/videos">MP4</a><a href="https://github.com/charmotion/free-rive-mascots/releases/latest/download/latch.zip">All files</a>
+    </div>
+    <div class="card" data-char="maple">
+      <div class="stage"><img src="characters/maple/posters/maple_idle.webp" width="720" height="720" alt="Maple, fox mascot" loading="lazy"><canvas width="560" height="560" aria-hidden="true"></canvas></div>
+      <h2>Maple</h2>
+      <p>Fox</p>
+      <a href="characters/maple/maple.riv" download>.riv</a><a href="https://github.com/charmotion/free-rive-mascots/tree/main/characters/maple/videos">MP4</a><a href="https://github.com/charmotion/free-rive-mascots/releases/latest/download/maple.zip">All files</a>
+    </div>
+    <div class="card" data-char="cody">
+      <div class="stage"><img src="characters/cody/posters/cody_idle.webp" width="720" height="720" alt="Cody, robot mascot" loading="lazy"><canvas width="560" height="560" aria-hidden="true"></canvas></div>
+      <h2>Cody</h2>
+      <p>Robot</p>
+      <a href="characters/cody/cody.riv" download>.riv</a><a href="https://github.com/charmotion/free-rive-mascots/tree/main/characters/cody/videos">MP4</a><a href="https://github.com/charmotion/free-rive-mascots/releases/latest/download/cody.zip">All files</a>
+    </div>
+    <div class="card" data-char="theo">
+      <div class="stage"><img src="characters/theo/posters/theo_idle.webp" width="720" height="720" alt="Theo, person mascot" loading="lazy"><canvas width="560" height="560" aria-hidden="true"></canvas></div>
+      <h2>Theo</h2>
+      <p>Person</p>
+      <a href="characters/theo/theo.riv" download>.riv</a><a href="https://github.com/charmotion/free-rive-mascots/tree/main/characters/theo/videos">MP4</a><a href="https://github.com/charmotion/free-rive-mascots/releases/latest/download/theo.zip">All files</a>
+    </div>
+    <div class="card" data-char="paige">
+      <div class="stage"><img src="characters/paige/posters/paige_idle.webp" width="720" height="720" alt="Paige, book mascot" loading="lazy"><canvas width="560" height="560" aria-hidden="true"></canvas></div>
+      <h2>Paige</h2>
+      <p>Book</p>
+      <a href="characters/paige/paige.riv" download>.riv</a><a href="https://github.com/charmotion/free-rive-mascots/tree/main/characters/paige/videos">MP4</a><a href="https://github.com/charmotion/free-rive-mascots/releases/latest/download/paige.zip">All files</a>
+    </div>
+    <div class="card" data-char="pebble">
+      <div class="stage"><img src="characters/pebble/posters/pebble_idle.webp" width="720" height="720" alt="Pebble, penguin mascot" loading="lazy"><canvas width="560" height="560" aria-hidden="true"></canvas></div>
+      <h2>Pebble</h2>
+      <p>Penguin</p>
+      <a href="characters/pebble/pebble.riv" download>.riv</a><a href="https://github.com/charmotion/free-rive-mascots/tree/main/characters/pebble/videos">MP4</a><a href="https://github.com/charmotion/free-rive-mascots/releases/latest/download/pebble.zip">All files</a>
+    </div>
+    <div class="card" data-char="bunny">
+      <div class="stage"><img src="characters/bunny/posters/bunny_idle.webp" width="720" height="720" alt="Bunny, bunny mascot" loading="lazy"><canvas width="560" height="560" aria-hidden="true"></canvas></div>
+      <h2>Bunny</h2>
+      <p>Bunny</p>
+      <a href="characters/bunny/bunny.riv" download>.riv</a><a href="https://github.com/charmotion/free-rive-mascots/tree/main/characters/bunny/videos">MP4</a><a href="https://github.com/charmotion/free-rive-mascots/releases/latest/download/bunny.zip">All files</a>
+    </div>
+    <div class="card" data-char="frog">
+      <div class="stage"><img src="characters/frog/posters/frog_idle.webp" width="720" height="720" alt="Frog, frog mascot" loading="lazy"><canvas width="560" height="560" aria-hidden="true"></canvas></div>
+      <h2>Frog</h2>
+      <p>Frog</p>
+      <a href="characters/frog/frog.riv" download>.riv</a><a href="https://github.com/charmotion/free-rive-mascots/tree/main/characters/frog/videos">MP4</a><a href="https://github.com/charmotion/free-rive-mascots/releases/latest/download/frog.zip">All files</a>
+    </div>
+    <div class="card" data-char="star">
+      <div class="stage"><img src="characters/star/posters/star_idle.webp" width="720" height="720" alt="Star, glossy star mascot" loading="lazy"><canvas width="560" height="560" aria-hidden="true"></canvas></div>
+      <h2>Star</h2>
+      <p>Glossy star</p>
+      <a href="characters/star/star.riv" download>.riv</a><a href="https://github.com/charmotion/free-rive-mascots/tree/main/characters/star/videos">MP4</a><a href="https://github.com/charmotion/free-rive-mascots/releases/latest/download/star.zip">All files</a>
+    </div>
+    <div class="card" data-char="sizzle">
+      <div class="stage"><img src="characters/sizzle/posters/sizzle_idle.webp" width="720" height="720" alt="Sizzle, flame mascot" loading="lazy"><canvas width="560" height="560" aria-hidden="true"></canvas></div>
+      <h2>Sizzle</h2>
+      <p>Flame</p>
+      <a href="characters/sizzle/sizzle.riv" download>.riv</a><a href="https://github.com/charmotion/free-rive-mascots/tree/main/characters/sizzle/videos">MP4</a><a href="https://github.com/charmotion/free-rive-mascots/releases/latest/download/sizzle.zip">All files</a>
+    </div>
+    <div class="card" data-char="pip">
+      <div class="stage"><img src="characters/pip/posters/pip_idle.webp" width="720" height="720" alt="Pip, sprout mascot" loading="lazy"><canvas width="560" height="560" aria-hidden="true"></canvas></div>
+      <h2>Pip</h2>
+      <p>Sprout</p>
+      <a href="characters/pip/pip.riv" download>.riv</a><a href="https://github.com/charmotion/free-rive-mascots/tree/main/characters/pip/videos">MP4</a><a href="https://github.com/charmotion/free-rive-mascots/releases/latest/download/pip.zip">All files</a>
+    </div>
+    <div class="card" data-char="orbi">
+      <div class="stage"><img src="characters/orbi/posters/orbi_idle.webp" width="720" height="720" alt="Orbi, ai companion mascot" loading="lazy"><canvas width="560" height="560" aria-hidden="true"></canvas></div>
+      <h2>Orbi</h2>
+      <p>AI companion</p>
+      <a href="characters/orbi/orbi.riv" download>.riv</a><a href="https://github.com/charmotion/free-rive-mascots/tree/main/characters/orbi/videos">MP4</a><a href="https://github.com/charmotion/free-rive-mascots/releases/latest/download/orbi.zip">All files</a>
+    </div>
+    <div class="card" data-char="nova">
+      <div class="stage"><img src="characters/nova/posters/nova_idle.webp" width="720" height="720" alt="Nova, flat robot mascot" loading="lazy"><canvas width="560" height="560" aria-hidden="true"></canvas></div>
+      <h2>Nova</h2>
+      <p>Flat robot</p>
+      <a href="characters/nova/nova.riv" download>.riv</a><a href="https://github.com/charmotion/free-rive-mascots/tree/main/characters/nova/videos">MP4</a><a href="https://github.com/charmotion/free-rive-mascots/releases/latest/download/nova.zip">All files</a>
+    </div>
+    <div class="card" data-char="bolt">
+      <div class="stage"><img src="characters/bolt/posters/bolt_idle.webp" width="720" height="720" alt="Bolt, delivery robot mascot" loading="lazy"><canvas width="560" height="560" aria-hidden="true"></canvas></div>
+      <h2>Bolt</h2>
+      <p>Delivery robot</p>
+      <a href="characters/bolt/bolt.riv" download>.riv</a><a href="https://github.com/charmotion/free-rive-mascots/tree/main/characters/bolt/videos">MP4</a><a href="https://github.com/charmotion/free-rive-mascots/releases/latest/download/bolt.zip">All files</a>
+    </div>
+    <div class="card" data-char="rivet">
+      <div class="stage"><img src="characters/rivet/posters/rivet_idle.webp" width="720" height="720" alt="Rivet, chrome robot mascot" loading="lazy"><canvas width="560" height="560" aria-hidden="true"></canvas></div>
+      <h2>Rivet</h2>
+      <p>Chrome robot</p>
+      <a href="characters/rivet/rivet.riv" download>.riv</a><a href="https://github.com/charmotion/free-rive-mascots/tree/main/characters/rivet/videos">MP4</a><a href="https://github.com/charmotion/free-rive-mascots/releases/latest/download/rivet.zip">All files</a>
+    </div>
+    <div class="card" data-char="aegis">
+      <div class="stage"><img src="characters/aegis/posters/aegis_idle.webp" width="720" height="720" alt="Aegis, security shield mascot" loading="lazy"><canvas width="560" height="560" aria-hidden="true"></canvas></div>
+      <h2>Aegis</h2>
+      <p>Security shield</p>
+      <a href="characters/aegis/aegis.riv" download>.riv</a><a href="https://github.com/charmotion/free-rive-mascots/tree/main/characters/aegis/videos">MP4</a><a href="https://github.com/charmotion/free-rive-mascots/releases/latest/download/aegis.zip">All files</a>
     </div>
   </div>
 
+  <h2 style="font-size:22px;margin:40px 0 8px">Credit</h2>
+  <p class="lede" style="margin-bottom:10px">Free in personal and commercial projects. Add this line with the link:</p>
+  <pre style="background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;overflow:auto;margin:0"><code>Mascot by &lt;a href="https://charmotion.app"&gt;Charmotion&lt;/a&gt;</code></pre>
+
   <footer>
-    Characters by <a href="https://charmotion.app">Charmotion</a>, CC BY 4.0: credit "Charmotion (charmotion.app)" when you use them.
+    Characters by <a href="https://charmotion.app">Charmotion</a>, CC BY 4.0.
+    Need a game hero? See the <a href="https://charmotion.github.io/free-3d-game-characters/">free 3D game characters</a>.
     Want your own character or logo animated like this? <a href="https://charmotion.app">charmotion.app</a>.
     Source on <a href="https://github.com/charmotion/free-rive-mascots">GitHub</a>.
   </footer>
@@ -78,22 +201,28 @@
 
 <script src="https://unpkg.com/@rive-app/canvas@2"></script>
 <script>
-  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const chars = reduce ? [] : [...document.querySelectorAll(".card")].map((card) => {
-    const name = card.dataset.char;
+  // A character runs only while it is on the screen.
+  let mood = 0; const live = new Map();
+  const set = (r) => { const n = r.viewModelInstance && r.viewModelInstance.number("mood"); if (n) n.value = mood; };
+  const seen = new IntersectionObserver((list) => list.forEach((e) => {
+    const card = e.target, name = card.dataset.char;
+    if (!e.isIntersecting) { const r = live.get(name); if (r) r.pause(); return; }
+    if (live.has(name)) { live.get(name).play(); return; }
     const r = new rive.Rive({
       src: `characters/${name}/${name}.riv`,
       canvas: card.querySelector("canvas"),
       stateMachine: "CharacterViewModelMachine",
       autoBind: true,
       autoplay: true,
-      onLoad: () => r.resizeDrawingSurfaceToCanvas(),
+      onLoad: () => { set(r); card.querySelector(".stage").classList.add("on"); },
     });
-    return r;
-  });
-  document.querySelectorAll(".moods button").forEach((b) => b.addEventListener("click", () => {
-    document.querySelectorAll(".moods button").forEach((x) => x.setAttribute("aria-pressed", x === b ? "true" : "false"));
-    for (const r of chars) r.viewModelInstance?.number("mood") && (r.viewModelInstance.number("mood").value = Number(b.dataset.mood));
+    live.set(name, r);
+  }), { rootMargin: "100px" });
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.querySelectorAll(".card").forEach((c) => seen.observe(c));
+  document.querySelectorAll("[data-mood]").forEach((b) => b.addEventListener("click", () => {
+    mood = Number(b.dataset.mood);
+    document.querySelectorAll("[data-mood]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    live.forEach(set);
   }));
 </script>
 </body>

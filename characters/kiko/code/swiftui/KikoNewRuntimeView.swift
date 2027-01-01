@@ -2,7 +2,7 @@ import SwiftUI
 import RiveRuntime   // Swift Package: https://github.com/rive-app/rive-ios
 
 /// New Apple runtime (async, Data Binding). The `Character` view model drives
-/// CharacterViewModelMachine. Uses KikoMood / KikoReaction from KikoView.swift.
+/// CharacterViewModelMachine. Uses KikoMood from KikoView.swift.
 /// Add kiko.riv to the app bundle.
 @MainActor
 final class KikoCharacter: ObservableObject {
@@ -21,11 +21,6 @@ final class KikoCharacter: ObservableObject {
 
     func setMood(_ mood: KikoMood) {
         instance?.setValue(of: NumberProperty(path: "mood"), to: Float(mood.rawValue))
-    }
-
-    /// e.g. `character.play(.success)` after a save.
-    func play(_ reaction: KikoReaction) {
-        instance?.fire(trigger: TriggerProperty(path: reaction.rawValue))
     }
 }
 

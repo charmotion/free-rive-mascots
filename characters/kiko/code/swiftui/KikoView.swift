@@ -9,12 +9,6 @@ enum KikoMood: Double {
     case idle = 0, happy = 1, wave = 2, thinking = 3, sad = 4, loading = 5, listening = 6, talking = 7, sleeping = 8, attention = 9
 }
 
-/// One-shot triggers: each plays once, then the character returns to its current mood.
-/// `exit` leaves it hidden until `enter` fires.
-enum KikoReaction: String {
-    // none in this character yet
-}
-
 struct KikoView: View {
     @StateObject var character = RiveViewModel(
         fileName: "kiko",                      // add kiko.riv to the app bundle
@@ -28,9 +22,6 @@ struct KikoView: View {
             .onAppear { character.setInput("mood", value: mood.rawValue) }
             .onChange(of: mood) { _, new in character.setInput("mood", value: new.rawValue) }
     }
-
-    /// e.g. `view.play(.success)` after a save.
-    func play(_ reaction: KikoReaction) { character.triggerInput(reaction.rawValue) }
 }
 
 /// Launch / splash: plays `launch` once, then settles into idle.

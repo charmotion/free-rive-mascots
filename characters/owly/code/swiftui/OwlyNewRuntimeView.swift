@@ -2,7 +2,7 @@ import SwiftUI
 import RiveRuntime   // Swift Package: https://github.com/rive-app/rive-ios
 
 /// New Apple runtime (async, Data Binding). The `Character` view model drives
-/// CharacterViewModelMachine. Uses OwlyMood / OwlyReaction from OwlyView.swift.
+/// CharacterViewModelMachine. Uses OwlyMood from OwlyView.swift.
 /// Add owly.riv to the app bundle.
 @MainActor
 final class OwlyCharacter: ObservableObject {
@@ -21,11 +21,6 @@ final class OwlyCharacter: ObservableObject {
 
     func setMood(_ mood: OwlyMood) {
         instance?.setValue(of: NumberProperty(path: "mood"), to: Float(mood.rawValue))
-    }
-
-    /// e.g. `character.play(.success)` after a save.
-    func play(_ reaction: OwlyReaction) {
-        instance?.fire(trigger: TriggerProperty(path: reaction.rawValue))
     }
 }
 
